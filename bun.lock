@@ -16,8 +16,8 @@
         "lucide-react": "^1.80.0",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
-        "unkernel": "0.2.0-261128-df6d726",
-        "wland": "0.1.0-261125-0023837",
+        "unkernel": "0.3.0-261211-8c60aa6",
+        "wland": "0.1.0-261208-e72f4c9",
       },
       "devDependencies": {
         "@tailwindcss/vite": "^4.3.5",
@@ -705,7 +705,7 @@
 
     "universalify": ["universalify@2.0.1", "", {}, "sha512-gptHNQghINnc/vTGIk0SOFGFNXw7JVrlRUtConJRlvaw6DuX0wO5Jeko9sWrMBhh+PsYAZ7oXAiOnf/UKogyiw=="],
 
-    "unkernel": ["unkernel@0.2.0-261128-df6d726", "", { "bin": { "unkernel": "dist/cli.mjs" } }, "sha512-nr1ci+83I3Fyfgkiem+Qyr3Eu8/ruk7Gw1IQJ+w+aU+ZVRiCIGG/1v5D1M4Keee3wmbTz9QqGNLZx1ZSHhlDOg=="],
+    "unkernel": ["unkernel@0.3.0-261211-8c60aa6", "", { "bin": { "unkernel": "dist/cli.mjs" } }, "sha512-jT9F0JIsmmdXmi2217tgIWDaE5HtquEUkrlj8mhFLBdKhTqlXebkZUqVgoavG6YUThvKMOQB9dnZreEOrpn+8g=="],
 
     "unkernel-legacy": ["unkernel@0.2.0-261123-8f039c5", "", { "bin": { "unkernel": "dist/cli.mjs" } }, "sha512-bxKaZ9H3dLI2ZVXLwcGBLLGLU2QMQmNWIovYkWIbWXOEBCMW4kksAmVVWSkLEVy59vfMUA7RYeAneTM+NGp2wg=="],
 
@@ -727,7 +727,7 @@
 
     "which": ["which@4.0.0", "", { "dependencies": { "isexe": "^3.1.1" }, "bin": { "node-which": "bin/which.js" } }, "sha512-GlaYyEb07DPxYCKhKzplCWBJtvxZcZMrL+4UkrTSJHHPyZU4mYYTv3qaOe77H7EODLSSopAUFAc6W8U4yqvscg=="],
 
-    "wland": ["wland@0.1.0-261125-0023837", "", { "bin": { "wland": "dist/cli.mjs" } }, "sha512-MYZxL0g8ZYkraRWNCbZjHB7cNLtCgJ6EEqQsVUuX8Sp1K2k3ymmgugd/JmF5ghv6bgLGENXUGdbhElQ4UBc2sg=="],
+    "wland": ["wland@0.1.0-261208-e72f4c9", "", { "bin": { "wland": "dist/cli.mjs" } }, "sha512-39fQYg5H8MpqIjk5wNiKUWgLmUt7lDdP6awqsVP3YmWY7tATM5pJkilF0efVVWQyQfmyuisKUgXj7+eVpdcvzw=="],
 
     "wland-legacy": ["wland@0.1.0-261122-6617578", "", { "bin": { "wland": "dist/cli.mjs" } }, "sha512-8gqEmhbl+vcW/zqtXhPh9rr1xxWpoFKkNnSb6avA58aYJTUGHfFk9khuhT98vQpwaWbaslcIHmvxwDAhtHTxQQ=="],
 
